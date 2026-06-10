@@ -1,0 +1,15 @@
+{
+	"name": "RGAzureDataFactory26",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "959f320a-224e-4fdc-96db-91b58922f008",
+		"tenantId": "e061dcb0-b27b-4587-b405-e9f1dc5ccce4"
+	}
+}
